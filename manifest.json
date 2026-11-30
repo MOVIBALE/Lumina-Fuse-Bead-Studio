@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
   "id": "lumina.bead-pattern",
-  "version": "1.0.9-dev.0",
+  "version": "1.0.9",
   "name": {
     "zh-CN": "拼豆工作台",
     "en-US": "Fuse Bead Studio"
