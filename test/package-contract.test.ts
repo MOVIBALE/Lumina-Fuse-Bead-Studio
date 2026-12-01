@@ -16,7 +16,7 @@ describe("module package contract", () => {
 
     expect(manifest.version).toBe(packageJson.version);
     expect(manifest.version).toBe(BEAD_MODULE_VERSION);
-    expect(BEAD_MODULE_VERSION).toBe("1.0.9-dev.0");
+    expect(BEAD_MODULE_VERSION).toBe("1.0.9");
 
     expect(manifest).toEqual({
       manifestVersion: 1,
